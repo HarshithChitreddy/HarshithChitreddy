@@ -4,6 +4,7 @@
 
 | Where | Role | When |
 |---|---|---|
+| SHARCS Lab, Colorado State University | AI Researcher | Jan – Dec 2026 |
 | Zinnia | Software Engineer Intern | May – Aug 2026 |
 | Rocket Lawyer | Software Engineer Intern | Jun – Dec 2025 |
 | Flint Animal Cancer Center | Web Developer | Mar 2025 – Present |
